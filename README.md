@@ -5,7 +5,7 @@ World Bank open data with Python, pandas and matplotlib. The script downloads
 the indicators itself, cleans them into one CSV, prints the headline numbers,
 saves three charts and writes an Excel summary.
 
-![Egypt unemployment](charts/egypt_unemployment.png)
+![Egypt unemployment](egypt_unemployment.png)
 
 ## What the data says
 
@@ -23,9 +23,9 @@ All figures are the latest World Bank year, 2024, computed by `analysis.py`.
   $4,233 in 2022. That fall is in current US dollars, so part of it is the 2023-24
   Egyptian pound devaluation rather than a fall in real output.
 
-![Egypt participation by sex](charts/egypt_participation.png)
+![Egypt participation by sex](egypt_participation.png)
 
-![Youth unemployment against peers](charts/youth_unemployment_peers.png)
+![Youth unemployment against peers](youth_unemployment_peers.png)
 
 ## Data
 
@@ -56,9 +56,9 @@ python analysis.py
 
 The script needs an internet connection for the World Bank API. It writes:
 
-- `data/mena_labour_indicators.csv` - 120 rows, one per country and year
-- `charts/*.png` - the three charts above
-- `output/egypt_labour_summary.xlsx` - Egypt's indicators by year, one sheet
+- `mena_labour_indicators.csv` - 120 rows, one per country and year
+- `egypt_unemployment.png`, `egypt_participation.png`, `youth_unemployment_peers.png` - the three charts above
+- `egypt_labour_summary.xlsx` - Egypt's indicators by year, one sheet
 
 ## Files
 
@@ -66,5 +66,5 @@ The script needs an internet connection for the World Bank API. It writes:
 | --- | --- |
 | `analysis.py` | downloads the indicators, builds the dataset, charts it, writes the Excel summary |
 | `requirements.txt` | pandas, matplotlib, openpyxl |
-| `data/mena_labour_indicators.csv` | the cleaned dataset the charts are built from |
-| `output/egypt_labour_summary.xlsx` | Egypt only, by year |
+| `mena_labour_indicators.csv` | the cleaned dataset the charts are built from |
+| `egypt_labour_summary.xlsx` | Egypt only, by year |
