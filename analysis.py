@@ -48,9 +48,9 @@ START_YEAR = 2005
 END_YEAR = 2024
 
 ROOT = Path(__file__).resolve().parent
-DATA_DIR = ROOT / "data"
-CHART_DIR = ROOT / "charts"
-OUT_DIR = ROOT / "output"
+DATA_DIR = ROOT
+CHART_DIR = ROOT
+OUT_DIR = ROOT
 
 
 def fetch_indicator(indicator_code: str) -> list[dict]:
